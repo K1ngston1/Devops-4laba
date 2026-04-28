@@ -3,6 +3,7 @@ replicaCount: 2
 image:
   repository: staleread/hmp-api
   tag: "latest"
+  pullPolicy: Always
 
 containerPort: 8000
 

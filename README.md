@@ -5,13 +5,13 @@ Infrastructure configuration for [HearMyPaper Backend](https://github.com/staler
 ## Prerequisites
 
 ```bash
-sudo pacman -S minikube kubectl helm argocd
+winget install argoproj.argocd
 ```
 
 ## Cluster setup
 
 ```bash
-minikube start
+minikube start --driver=docker
 minikube addons enable ingress
 ```
 

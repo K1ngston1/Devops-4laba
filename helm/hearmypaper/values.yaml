@@ -1,4 +1,4 @@
-replicaCount: 2
+replicaCount: 3
 
 image:
   repository: staleread/hmp-api
@@ -42,3 +42,9 @@ postgresql:
     database: hmp-postgres
 redis:
   password: password
+
+metrics:
+  enabled: false
+
+serviceMonitor:
+  enabled: false
